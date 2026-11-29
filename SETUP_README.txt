@@ -41,12 +41,15 @@ STEP 4 — Email login
 - Email confirmation ON hai: naya user signup ke baad apne email ka link open karega, tab session milega.
 - Testing ke liye aap Authentication > Providers > Email me "Confirm email" OFF kar sakte hain; public launch se pehle ON zaroor kar dena.
 
-STEP 5 — Google login (abhi pending — aapki credentials chahiye)
+STEP 5 — Google login (abhi pending — Google Cloud access chahiye)
+0. IMPORTANT: January 2026 se Google Cloud Console access ke liye Google account par 2-step verification (MFA) mandatory hai. Pehle https://myaccount.google.com/security par ja kar 2SV enable karein, warna OAuth client nahi ban sakta.
 1. Google Cloud Console > APIs & Services > Credentials > Create Credentials > OAuth client ID > Web application.
-2. Authorized redirect URI me wohi URL lagayein jo Supabase > Authentication > Providers > Google screen par "Callback URL / Redirect URL" ke naam se dikh rahi hai.
-3. Client ID aur Client Secret ko Supabase > Authentication > Providers > Google me paste karein aur provider ON karein.
+2. Authorized redirect URI me yahi URL lagayein:
+   https://kcjmauqgwtdvlgzljaob.supabase.co/auth/v1/callback
+3. Client ID aur Client Secret ko Supabase > Authentication > Providers > Google me paste karein aur provider ON karein. Secret sirf Supabase dashboard me rahega — index.html me kabhi na lagayein.
 4. Supabase > Authentication > URL Configuration me Site URL = https://malikfahad107545-jpg.github.io/factoflal/ aur redirect URLs me yahi URL add karein.
 5. Google OAuth file:// par reliably kaam nahi karta — hosted HTTPS URL use karein.
+6. Test ke baad Google OAuth consent screen ko "In Production" par publish karein, warna sirf test users hi login kar sakte hain.
 
 STEP 6 — Publish updates to GitHub Pages
 - GitHub repo: https://github.com/malikfahad107545-jpg/factoflal
