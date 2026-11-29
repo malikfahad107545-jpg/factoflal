@@ -158,6 +158,8 @@ drop policy if exists "Users read own watch history" on public.watch_history;
 create policy "Users read own watch history" on public.watch_history for select using (auth.uid()=user_id);
 drop policy if exists "Users insert own watch history" on public.watch_history;
 create policy "Users insert own watch history" on public.watch_history for insert with check (auth.uid()=user_id);
+drop policy if exists "Users update own watch history" on public.watch_history;
+create policy "Users update own watch history" on public.watch_history for update using (auth.uid()=user_id) with check (auth.uid()=user_id);
 drop policy if exists "Users delete own watch history" on public.watch_history;
 create policy "Users delete own watch history" on public.watch_history for delete using (auth.uid()=user_id);
 
