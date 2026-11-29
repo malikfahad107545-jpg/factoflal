@@ -20,10 +20,16 @@ main{padding:26px clamp(16px,3vw,42px);min-width:0}.tabs{display:flex;gap:9px;ov
 .shorts-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px}.short-card{aspect-ratio:9/15;border-radius:15px;background:var(--panel);overflow:hidden;position:relative;cursor:pointer}.short-card img,.short-card video{width:100%;height:100%;object-fit:cover}.short-caption{position:absolute;bottom:0;left:0;right:0;padding:30px 10px 12px;color:white;background:linear-gradient(transparent,#000b);font-weight:700}
 .empty{padding:35px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px}.hidden{display:none!important}
 .modal{position:fixed;inset:0;background:#0009;z-index:20;display:grid;place-items:center;padding:16px}.dialog{width:min(560px,100%);max-height:92vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:23px}.dialog h2{margin:0 0 17px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-weight:700;font-size:13px}.field input,.field textarea,.field select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);outline:none}.field textarea{min-height:85px;resize:vertical}.row{display:flex;gap:10px}.row>*{flex:1}.dialog-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}.close{float:right;background:var(--soft);color:var(--text);border-radius:50%;width:32px;height:32px}
-.profile-cover{height:180px;background:var(--panel);border-radius:18px;overflow:hidden}.profile-cover img{width:100%;height:100%;object-fit:cover}.profile-info{display:flex;gap:18px;align-items:center;margin:-32px 0 22px 20px;position:relative}.profile-info .avatar{width:90px;height:90px;border:5px solid var(--bg);font-size:24px}.profile-info h1{margin:0}.profile-info p{margin:4px 0;color:var(--muted)}
+.profile-cover{height:200px;background:linear-gradient(120deg,var(--panel),var(--soft));border-radius:18px;overflow:hidden}.profile-cover img{width:100%;height:100%;object-fit:cover}
+.profile-head{display:flex;gap:18px;align-items:flex-start;padding:18px 4px 6px}.profile-head .avatar{width:92px;height:92px;flex:none;border:4px solid var(--bg);font-size:26px;box-shadow:0 3px 14px #0002}.profile-head .avatar img{width:100%;height:100%;object-fit:cover}
+.channel-title{font-size:clamp(22px,3vw,30px);letter-spacing:-.7px;margin:0}.channel-handle{color:var(--muted);font-size:14px;margin-top:3px}.channel-stats{color:var(--muted);font-size:13px;margin-top:5px}.channel-desc{font-size:14px;margin-top:10px;white-space:pre-wrap;max-width:720px;line-height:1.5}
+.channel-tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);margin:6px 0 18px;padding-bottom:10px;flex-wrap:wrap}.channel-tabs button{padding:9px 16px;border-radius:20px;background:transparent;color:var(--muted);font-weight:700}.channel-tabs button.active{background:var(--soft);color:var(--text)}
+.video-card{transition:transform .15s ease}.video-card:hover .thumb{transform:translateY(-2px);box-shadow:0 8px 20px #0002}
+.type-picker{display:flex;gap:10px;margin:12px 0}.type-opt{flex:1;border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:14px 12px;text-align:left;color:var(--text)}.type-opt.active{border-color:var(--black);background:var(--soft);box-shadow:inset 0 0 0 1px var(--black)}.type-opt b{display:block;font-size:15px;margin-bottom:3px}.type-opt span{color:var(--muted);font-size:12px}
+.crop-stage{position:relative;width:100%;aspect-ratio:1/1;max-height:330px;overflow:hidden;border-radius:14px;background:#111;touch-action:none;margin:12px 0}.crop-stage.banner{aspect-ratio:3/1;max-height:none}.crop-stage img{position:absolute;max-width:none;user-select:none;-webkit-user-drag:none}.crop-grid{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 33.3%,#ffffff55 33.3%,#ffffff55 33.6%,transparent 33.6%,transparent 66.6%,#ffffff55 66.6%,#ffffff55 66.9%,transparent 66.9%),linear-gradient(0deg,transparent 33.3%,#ffffff55 33.3%,#ffffff55 33.6%,transparent 33.6%,transparent 66.6%,#ffffff55 66.6%,#ffffff55 66.9%,transparent 66.9%)}.crop-preview{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--soft)}.crop-preview.banner{width:84px;height:28px;border-radius:6px}
 .video-page{max-width:1050px}.player{width:100%;aspect-ratio:16/9;background:#000;border-radius:15px;overflow:hidden}.player video{width:100%;height:100%}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.comment{padding:12px 0;border-bottom:1px solid var(--line)}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--black);color:var(--bg);padding:12px 18px;border-radius:30px;z-index:40;max-width:90vw;text-align:center}.my-card-tools{display:flex;gap:7px;margin-top:8px}.short-viewer{display:grid;gap:10px;justify-items:center}.short-viewer video{width:min(340px,90vw);max-height:65vh;border-radius:16px;background:#000}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shorts-row{grid-template-columns:repeat(4,minmax(0,1fr))}.layout{grid-template-columns:76px minmax(0,1fr)}.side{padding:15px 8px}.nav{justify-content:center;padding:13px 4px}.nav .nav-label{display:none}.side .side-note{display:none}}
-@media(max-width:650px){.top{padding:0 12px;gap:10px}.brand{font-size:19px}.search{width:auto;flex:1}.search button{display:none}.top-actions .desktop{display:none}.layout{display:block}.side{position:fixed;z-index:6;bottom:0;top:auto;height:62px;min-height:0;width:100%;border-right:0;border-top:1px solid var(--line);background:var(--bg);display:flex;justify-content:space-around;padding:5px}.side hr,.side-note{display:none}.nav{margin:0;display:grid;gap:0;font-size:10px;padding:4px}.nav span{font-size:19px}.nav .nav-label{display:block}.layout main{padding:18px 13px 80px}.grid{grid-template-columns:1fr;gap:19px}.shorts-row{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:19px}.profile-info{margin-left:10px}.profile-cover{height:130px}}
+@media(max-width:650px){.top{padding:0 12px;gap:10px}.brand{font-size:19px}.search{width:auto;flex:1}.search button{display:none}.top-actions .desktop{display:none}.layout{display:block}.side{position:fixed;z-index:6;bottom:0;top:auto;height:62px;min-height:0;width:100%;border-right:0;border-top:1px solid var(--line);background:var(--bg);display:flex;justify-content:space-around;padding:5px}.side hr,.side-note{display:none}.nav{margin:0;display:grid;gap:0;font-size:10px;padding:4px}.nav span{font-size:19px}.nav .nav-label{display:block}.layout main{padding:18px 13px 80px}.grid{grid-template-columns:1fr;gap:19px}.shorts-row{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:19px}.profile-head{padding:12px 2px 4px;gap:12px}.profile-head .avatar{width:74px;height:74px}.profile-cover{height:150px}.channel-desc{font-size:13px}.type-picker{flex-direction:column}}
 </style></head>
 <body>
 <header class="top">
@@ -66,6 +72,7 @@ const languages=['Urdu','English','Hindi','Punjabi','Arabic','Bengali','Other'];
 let currentUser=null,currentProfile=null,currentPage='home',activeCategory='All';
 let allVideos=[],currentVideo=null,currentLikeCount=0,shortsList=[],shortIndex=0;
 let likedIds=new Set(),savedIds=new Set(),followingIds=new Set();
+let uploadKind='long',channelTab='videos',profileDraft={},pendingImages={},cropState=null,cropDrag=null;
 
 function esc(s=''){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function safeUrl(u){const s=String(u||'');return /^https?:\/\//i.test(s)?s:''}
@@ -261,19 +268,30 @@ async function loadComments(id){
 }
 
 /* ===================== UPLOAD / MANAGE VIDEOS ===================== */
-function openUpload(){
+function setUploadType(kind){
+ uploadKind=kind==='short'?'short':'long';
+ const l=$('typeLong'),s=$('typeShort');
+ if(l)l.className='type-opt'+(uploadKind==='long'?' active':'');
+ if(s)s.className='type-opt'+(uploadKind==='short'?' active':'');
+}
+function openUpload(kind){
  if(!needConfig()||!requireLogin())return;
  showModal(`<button class="close" onclick="closeModal()">×</button><h2>Upload video</h2>
+ <div class="field"><label>Video type</label>
+  <div class="type-picker">
+   <button type="button" class="type-opt" id="typeLong" onclick="setUploadType('long')"><b>▶ Long video</b><span>Normal 16:9 channel video</span></button>
+   <button type="button" class="type-opt" id="typeShort" onclick="setUploadType('short')"><b>▣ Short</b><span>Vertical short video</span></button>
+  </div></div>
  <div class="field"><label>Video title *</label><input id="upTitle" maxlength="120" placeholder="Give your video a title"></div>
  <div class="field"><label>Description</label><textarea id="upDesc" maxlength="2000" placeholder="Tell viewers about your video"></textarea></div>
  <div class="row"><div class="field"><label>Category *</label><select id="upCat">${categories.slice(1).map(c=>'<option>'+esc(c)+'</option>').join('')}</select></div>
  <div class="field"><label>Language</label><select id="upLang">${languages.map(c=>'<option>'+esc(c)+'</option>').join('')}</select></div></div>
- <div class="row"><div class="field"><label>Type</label><select id="upType"><option value="false">Long video</option><option value="true">Short video</option></select></div>
- <div class="field"><label>Visibility</label><select id="upVis"><option value="public">Public</option><option value="unlisted">Unlisted</option></select></div></div>
+ <div class="field"><label>Visibility</label><select id="upVis"><option value="public">Public</option><option value="unlisted">Unlisted</option></select></div>
  <div class="field"><label>Video file (MP4 / WebM / MOV) — max ${MAX_UPLOAD_MB} MB *</label><input id="upFile" type="file" accept="video/mp4,video/webm,video/quicktime"></div>
  <div class="field"><label>Thumbnail (optional, max ${MAX_IMAGE_MB} MB)</label><input id="upThumb" type="file" accept="image/*"></div>
  <p class="muted">Supabase Free plan par har file ki limit ${MAX_UPLOAD_MB} MB hai. Bari videos ke liye dedicated video hosting chahiye.</p>
  <div class="dialog-actions"><button class="pill" onclick="closeModal()">Cancel</button><button class="pill primary" id="upBtn" onclick="uploadVideo()">Publish video</button></div>`);
+ setUploadType(kind||'long');
 }
 async function uploadVideo(){
  if(!requireLogin())return;
@@ -296,7 +314,7 @@ async function uploadVideo(){
    if(!tr.error)thumbUrl=sb.storage.from('thumbnails').getPublicUrl(tp).data.publicUrl;
   }
  }
- const payload={user_id:currentUser.id,title,description:$('upDesc').value.trim(),category:$('upCat').value,language:$('upLang').value,is_short:$('upType').value==='true',visibility:$('upVis').value,video_url:videoUrl,thumbnail_url:thumbUrl};
+ const payload={user_id:currentUser.id,title,description:$('upDesc').value.trim(),category:$('upCat').value,language:$('upLang').value,is_short:uploadKind==='short',visibility:$('upVis').value,video_url:videoUrl,thumbnail_url:thumbUrl};
  const ins=await sb.from('videos').insert(payload);
  if(ins.error){await sb.storage.from('videos').remove([vpath]);btn.disabled=false;btn.textContent='Publish video';toast(ins.error.message);return}
  closeModal();toast('Video published!');await loadVideos();showPage('home');
@@ -333,7 +351,7 @@ async function renderShorts(){
  if(!sb){shell('Shorts','Pehle Supabase connect karein.','<div class="empty">Setup ke baad Shorts dikhate hain.</div>');return}
  const r=await sb.from('videos').select('*,profiles(username,channel_name)').eq('visibility','public').eq('is_short',true).order('created_at',{ascending:false}).limit(60);
  shortsList=r.data||[];
- shell('Shorts','Short videos, quick entertainment.',`<div class="shorts-row">${shortsList.map((v,i)=>`<div class="short-card" onclick="openShort(${i})">${v.thumbnail_url?'<img src="'+esc(safeUrl(v.thumbnail_url))+'" onerror="this.style.display=\'none\'">':'<div style="height:100%;display:grid;place-items:center">▶</div>'}<div class="short-caption">${esc(v.title)}</div></div>`).join('')||'<div class="empty">Abhi koi Short nahi hai.</div>'}</div>`);
+ shell('Shorts','Short videos, quick entertainment.',`<div class="section-head"><h2>Shorts feed</h2><button class="pill primary" onclick="openUpload('short')">＋ Upload short</button></div><div class="shorts-row">${shortsList.map((v,i)=>`<div class="short-card" onclick="openShort(${i})">${v.thumbnail_url?'<img src="'+esc(safeUrl(v.thumbnail_url))+'" onerror="this.style.display=\'none\'">':'<div style="height:100%;display:grid;place-items:center">▶</div>'}<div class="short-caption">${esc(v.title)}</div></div>`).join('')||'<div class="empty">Abhi koi Short nahi hai.</div>'}</div>`);
 }
 function openShort(i){
  shortIndex=Math.max(0,Math.min(i,shortsList.length-1));const v=shortsList[shortIndex];if(!v)return;
@@ -371,6 +389,7 @@ async function searchVideos(){
 }
 
 /* ===================== CHANNEL PROFILE ===================== */
+function setChannelTab(tab){channelTab=tab==='shorts'?'shorts':'videos';renderProfile()}
 async function renderProfile(){
  if(!needConfig())return;
  if(!currentUser){shell('My channel','Sign in to manage your channel.','<div class="empty">Pehle sign in karein.</div>');openAuth();return}
@@ -378,28 +397,109 @@ async function renderProfile(){
  currentProfile=r.data||currentProfile;const p=currentProfile||{};
  const vids=await sb.from('videos').select('*,profiles(username,channel_name,avatar_url)').eq('user_id',currentUser.id).order('created_at',{ascending:false});
  const rows=vids.data||[];
+ const followers=await sb.from('follows').select('id',{count:'exact',head:true}).eq('following_id',currentUser.id);
+ const subs=Number(followers.count||0);
+ const shorts=rows.filter(v=>v.is_short),longs=rows.filter(v=>!v.is_short);
+ const shown=channelTab==='shorts'?shorts:longs;
  $('main').innerHTML=`<div class="profile-cover">${p.banner_url?'<img src="'+esc(safeUrl(p.banner_url))+'">':''}</div>
- <div class="profile-info"><div class="avatar">${p.avatar_url?'<img class="avatar" src="'+esc(safeUrl(p.avatar_url))+'">':initials(p.channel_name)}</div>
- <div><h1>${esc(p.channel_name||'Your channel')}</h1><p>@${esc(p.username||'username')} · ${esc(p.description||'No channel description')}</p></div></div>
- <div class="actions"><button class="pill primary" onclick="editProfile()">Edit channel</button><button class="pill" onclick="openUpload()">＋ Upload</button><button class="pill" onclick="logout()">Sign out</button></div>
- <h2 style="margin-top:24px">Your videos (${rows.length})</h2><div class="grid">${rows.map(myVideoCard).join('')||'<div class="empty">Aapne abhi tak koi video upload nahi ki.</div>'}</div>`;
+ <div class="profile-head">
+  <div class="avatar">${p.avatar_url?'<img src="'+esc(safeUrl(p.avatar_url))+'">':initials(p.channel_name)}</div>
+  <div style="min-width:0;flex:1">
+   <h1 class="channel-title">${esc(p.channel_name||'Your channel')}</h1>
+   <div class="channel-handle">@${esc(p.username||'username')}</div>
+   <div class="channel-stats">${subs.toLocaleString()} subscribers · ${longs.length} videos · ${shorts.length} shorts</div>
+   <div class="channel-desc">${esc(p.description||'Add a channel description so viewers know what you create.')}</div>
+  </div>
+ </div>
+ <div class="actions"><button class="pill primary" onclick="editProfile()">Customize channel</button><button class="pill" onclick="openUpload('long')">＋ Upload video</button><button class="pill" onclick="openUpload('short')">＋ Upload short</button><button class="pill" onclick="logout()">Sign out</button></div>
+ <div class="channel-tabs"><button class="${channelTab==='videos'?'active':''}" onclick="setChannelTab('videos')">Videos (${longs.length})</button><button class="${channelTab==='shorts'?'active':''}" onclick="setChannelTab('shorts')">Shorts (${shorts.length})</button></div>
+ <div class="grid">${shown.map(myVideoCard).join('')||'<div class="empty" style="grid-column:1/-1">Yahan abhi koi content nahi hai.</div>'}</div>`;
+}
+function profilePreviewHtml(field,p){
+ const col=field==='avatar'?'avatar_url':'banner_url';
+ const url=pendingImages[field]?URL.createObjectURL(pendingImages[field]):safeUrl(p[col]);
+ const cls='crop-preview'+(field==='banner'?' banner':'');
+ return url?'<img class="'+cls+'" src="'+esc(url)+'">':'<div class="'+cls+'" style="display:grid;place-items:center;color:var(--muted);font-size:11px">None</div>';
+}
+function syncProfileDraft(){
+ if(!$('pUser'))return;
+ profileDraft={username:$('pUser').value.trim(),channel_name:$('pName').value.trim(),description:$('pDesc').value.trim()};
 }
 function editProfile(){
- const p=currentProfile||{};
+ const p={...(currentProfile||{}),...profileDraft};
  showModal(`<button class="close" onclick="closeModal()">×</button><h2>Customize your channel</h2>
- <div class="field"><label>Username (unique, 3-24)</label><input id="pUser" maxlength="24" value="${esc(p.username||'')}"></div>
- <div class="field"><label>Channel name</label><input id="pName" maxlength="80" value="${esc(p.channel_name||'')}"></div>
- <div class="field"><label>Description</label><textarea id="pDesc" maxlength="2000">${esc(p.description||'')}</textarea></div>
- <div class="row"><div class="field"><label>Profile logo (max ${MAX_IMAGE_MB} MB)</label><input id="pAvatar" type="file" accept="image/*"></div>
- <div class="field"><label>Banner (max ${MAX_IMAGE_MB} MB)</label><input id="pBanner" type="file" accept="image/*"></div></div>
+ <div class="field"><label>Username (unique, 3-24)</label><input id="pUser" maxlength="24" value="${esc(p.username||'')}" oninput="syncProfileDraft()"></div>
+ <div class="field"><label>Channel name</label><input id="pName" maxlength="80" value="${esc(p.channel_name||'')}" oninput="syncProfileDraft()"></div>
+ <div class="field"><label>Channel description</label><textarea id="pDesc" maxlength="2000" placeholder="Apne channel ke baare me likhein..." oninput="syncProfileDraft()">${esc(p.description||'')}</textarea></div>
+ <div class="row"><div class="field"><label>Profile logo (max ${MAX_IMAGE_MB} MB)</label><input id="pAvatar" type="file" accept="image/*" onchange="pickProfileImage('avatar',this.files[0])"><div>${profilePreviewHtml('avatar',p)}</div></div>
+ <div class="field"><label>Channel banner (max ${MAX_IMAGE_MB} MB)</label><input id="pBanner" type="file" accept="image/*" onchange="pickProfileImage('banner',this.files[0])"><div>${profilePreviewHtml('banner',p)}</div></div></div>
+ <p class="muted">Logo 1:1 aur banner 3:1 me crop hoga. Upload ke baad drag + zoom se adjust kar sakte hain.</p>
  <div class="dialog-actions"><button class="pill" onclick="closeModal()">Cancel</button><button class="pill primary" onclick="saveProfile()">Save changes</button></div>`);
 }
+function pickProfileImage(field,file){
+ if(!file)return;
+ if(!/^image\//.test(file.type)){toast('Sirf image file chunen');return}
+ if(file.size>MAX_IMAGE_MB*1024*1024){toast('Image '+MAX_IMAGE_MB+' MB se bari hai');return}
+ syncProfileDraft();
+ const url=URL.createObjectURL(file);
+ const img=new Image();
+ img.onload=()=>{
+  cropState={field,img,url,zoom:1,dx:0,dy:0,base:1,stage:null,imgEl:null};
+  showModal(`<button class="close" onclick="cropCancel()">×</button><h2>Crop ${field==='avatar'?'profile logo':'channel banner'}</h2>
+  <p class="muted">Image ko drag karke position set karein, phir zoom adjust karein.</p>
+  <div class="crop-stage ${field==='banner'?'banner':''}" id="cropStage" onpointerdown="cropDragStart(event)" onpointermove="cropDragMove(event)" onpointerup="cropDragEnd()" onpointerleave="cropDragEnd()"><img id="cropImg" src="${esc(url)}" alt=""><div class="crop-grid"></div></div>
+  <div class="field"><label>Zoom <span id="cropZoomVal">100%</span></label><input id="cropZoom" type="range" min="1" max="3" step="0.05" value="1" oninput="cropZoomChange(this.value)"></div>
+  <div class="dialog-actions"><button class="pill" onclick="cropCancel()">Cancel</button><button class="pill primary" onclick="cropApply()">Apply crop</button></div>`);
+  setTimeout(cropInit,30);
+ };
+ img.onerror=()=>{URL.revokeObjectURL(url);toast('Image load nahi hui')};
+ img.src=url;
+}
+function cropInit(){
+ const s=cropState;if(!s)return;
+ s.stage=$('cropStage');s.imgEl=$('cropImg');
+ if(!s.stage||!s.imgEl||!s.img.naturalWidth)return;
+ s.base=Math.max(s.stage.clientWidth/s.img.naturalWidth,s.stage.clientHeight/s.img.naturalHeight);
+ cropUpdate();
+}
+function cropUpdate(){
+ const s=cropState;if(!s?.stage||!s.imgEl)return;
+ const W=s.stage.clientWidth,H=s.stage.clientHeight;
+ const scale=s.base*s.zoom,w=s.img.naturalWidth*scale,h=s.img.naturalHeight*scale;
+ const maxX=Math.max(0,(w-W)/2),maxY=Math.max(0,(h-H)/2);
+ s.dx=Math.min(maxX,Math.max(-maxX,s.dx));s.dy=Math.min(maxY,Math.max(-maxY,s.dy));
+ const left=(W-w)/2+s.dx,top=(H-h)/2+s.dy;
+ s.imgEl.style.width=w+'px';s.imgEl.style.height=h+'px';s.imgEl.style.left=left+'px';s.imgEl.style.top=top+'px';
+ const z=$('cropZoomVal');if(z)z.textContent=Math.round(s.zoom*100)+'%';
+}
+function cropZoomChange(v){if(cropState){cropState.zoom=Number(v)||1;cropUpdate()}}
+function cropDragStart(e){if(!cropState)return;cropDrag={x:e.clientX,y:e.clientY,dx:cropState.dx,dy:cropState.dy};if(cropState.stage?.setPointerCapture)cropState.stage.setPointerCapture(e.pointerId)}
+function cropDragMove(e){if(!cropDrag||!cropState)return;cropState.dx=cropDrag.dx+(e.clientX-cropDrag.x);cropState.dy=cropDrag.dy+(e.clientY-cropDrag.y);cropUpdate()}
+function cropDragEnd(){cropDrag=null}
+function cropCancel(){if(cropState)URL.revokeObjectURL(cropState.url);cropState=null;editProfile()}
+function cropApply(){
+ const s=cropState;if(!s?.stage||!s.img)return;
+ const W=s.stage.clientWidth,H=s.stage.clientHeight,scale=s.base*s.zoom;
+ const left=(W-s.img.naturalWidth*scale)/2+s.dx,top=(H-s.img.naturalHeight*scale)/2+s.dy;
+ const srcX=Math.max(0,-left/scale),srcY=Math.max(0,-top/scale);
+ const srcW=Math.max(1,Math.min(s.img.naturalWidth-srcX,W/scale)),srcH=Math.max(1,Math.min(s.img.naturalHeight-srcY,H/scale));
+ const cw=s.field==='avatar'?400:1200,ch=s.field==='avatar'?400:400;
+ const canvas=document.createElement('canvas');canvas.width=cw;canvas.height=ch;
+ const ctx=canvas.getContext('2d');ctx.drawImage(s.img,srcX,srcY,srcW,srcH,0,0,cw,ch);
+ canvas.toBlob(b=>{
+  if(!b){toast('Crop save nahi hua');return}
+  pendingImages[s.field]=b;URL.revokeObjectURL(s.url);cropState=null;toast('Image crop ho gayi');editProfile();
+ },'image/png');
+}
 async function saveProfile(){
- const username=$('pUser').value.trim().replace(/^@/,'');
+ syncProfileDraft();
+ const username=(profileDraft.username||'').trim().replace(/^@/,'');
  if(!/^[a-zA-Z0-9_]{3,24}$/.test(username)){toast('Username 3-24 letters, numbers ya underscore ka ho');return}
- const data={username,channel_name:$('pName').value.trim()||username,description:$('pDesc').value.trim()};
- for(const [input,col,bucket] of [['pAvatar','avatar_url','avatars'],['pBanner','banner_url','banners']]){
-  const f=$(input).files[0];if(!f)continue;
+ const data={username,channel_name:(profileDraft.channel_name||'').trim()||username,description:(profileDraft.description||'').trim()};
+ for(const [field,col,bucket,input] of [['avatar','avatar_url','avatars','pAvatar'],['banner','banner_url','banners','pBanner']]){
+  const el=$(input);
+  const f=pendingImages[field]?new File([pendingImages[field]],field+'.png',{type:'image/png'}):(el?.files[0]||null);
+  if(!f)continue;
   if(f.size>MAX_IMAGE_MB*1024*1024){toast('Image '+MAX_IMAGE_MB+' MB se bari hai');return}
   const path=currentUser.id+'/'+stamp()+'.'+extOf(f.name);
   const u=await sb.storage.from(bucket).upload(path,f,{upsert:false});
@@ -409,6 +509,7 @@ async function saveProfile(){
  }
  const r=await sb.from('profiles').update(data).eq('id',currentUser.id);
  if(r.error){toast(r.error.message);return}
+ pendingImages={};profileDraft={};
  closeModal();await refreshUser();await renderProfile();toast('Channel updated');
 }
 
