@@ -220,7 +220,7 @@ async function toggleLike(id){
   const r=await sb.from('likes').insert({user_id:currentUser.id,video_id:id});
   if(r.error){toast(r.error.message);return}likedIds.add(id);currentLikeCount++;
  }
- $('likeBtn').innerHTML=(likedIds.has(id)?'♥ Liked':'♡ Like')+' <span id="likeCount">'+currentLikeCount+'</span>';
+ const lb=$('likeBtn');if(lb)lb.innerHTML=(likedIds.has(id)?'♥ Liked':'♡ Like')+' <span id="likeCount">'+currentLikeCount+'</span>';
 }
 async function toggleFollow(userId){
  if(!requireLogin())return;
@@ -232,7 +232,7 @@ async function toggleFollow(userId){
   const r=await sb.from('follows').insert({follower_id:currentUser.id,following_id:userId});
   if(r.error){toast(r.error.message);return}followingIds.add(userId);
  }
- $('followBtn').textContent=followingIds.has(userId)?'✓ Following':'＋ Follow';
+ const fb=$('followBtn');if(fb)fb.textContent=followingIds.has(userId)?'✓ Following':'＋ Follow';
 }
 async function toggleSave(id){
  if(!requireLogin())return;
@@ -243,7 +243,7 @@ async function toggleSave(id){
   const r=await sb.from('saved_videos').insert({user_id:currentUser.id,video_id:id});
   if(r.error){toast(r.error.message);return}savedIds.add(id);
  }
- $('saveBtn').textContent=savedIds.has(id)?'★ Saved':'♧ Save';
+ const sbBtn=$('saveBtn');if(sbBtn)sbBtn.textContent=savedIds.has(id)?'★ Saved':'♧ Save';
 }
 async function postComment(id){
  if(!requireLogin())return;
